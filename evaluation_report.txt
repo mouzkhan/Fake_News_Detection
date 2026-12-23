@@ -1,0 +1,49 @@
+FAKE NEWS DETECTION - EVALUATION REPORT
+================================================================================
+
+DATASET AND SPLIT
+----------------------------------------
+Source dataset: 20000 sampled articles
+Fake examples: 10000
+True/real examples: 10000
+Train/test split: 80/20, stratified
+Training examples: 16000
+Test examples: 4000
+Cross-validation: 5-fold on the training set
+
+MODEL COMPARISON
+----------------------------------------
+Model                Accuracy   Precision  Recall     F1         CV mean +/- std     
+Logistic Regression  0.9253     0.9083     0.9460     0.9268     0.9279 +/- 0.0044
+Multinomial NB       0.9110     0.9057     0.9175     0.9116     0.9089 +/- 0.0051
+Linear SVM           0.9247     0.9122     0.9400     0.9259     0.9221 +/- 0.0031
+
+BEST MODEL
+----------------------------------------
+Model: Logistic Regression
+Test accuracy: 0.9253
+Test precision: 0.9083
+Test recall: 0.9460
+Test F1-score: 0.9268
+5-fold CV accuracy: 0.9279 +/- 0.0044
+
+DETAILED CLASSIFICATION REPORT
+----------------------------------------
+              precision    recall  f1-score   support
+
+        Fake       0.94      0.90      0.92      2000
+        True       0.91      0.95      0.93      2000
+
+    accuracy                           0.93      4000
+   macro avg       0.93      0.93      0.93      4000
+weighted avg       0.93      0.93      0.93      4000
+
+CONFUSION MATRIX (rows=actual, columns=[Fake, True])
+[[1809  191]
+ [ 108 1892]]
+
+DATA LEAKAGE AND EVALUATION LIMITATIONS
+----------------------------------------
+Duplicate text and text with conflicting labels was removed before sampling and splitting.
+Cross-validation fits TF-IDF independently within each training fold.
+The 92.53% result is held-out dataset performance, not a guarantee of performance on unseen sources, time periods, or languages.
