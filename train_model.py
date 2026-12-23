@@ -6,8 +6,8 @@ from sklearn.linear_model import LogisticRegression
 import joblib
 
 # 1️⃣ Load dataset
-fake = pd.read_csv("Fake.csv")
-true = pd.read_csv("True.csv")
+fake = pd.read_csv("Fake_github.csv.gz")
+true = pd.read_csv("True_github.csv.gz")
 
 fake['label'] = 0
 true['label'] = 1

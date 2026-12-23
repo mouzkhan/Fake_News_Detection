@@ -94,8 +94,8 @@ with st.sidebar:
     
     # Load and display some stats
     try:
-        fake = pd.read_csv("Fake.csv")
-        true = pd.read_csv("True.csv")
+        fake = pd.read_csv("Fake_github.csv.gz")
+        true = pd.read_csv("True_github.csv.gz")
         
         st.write(f"**Total Articles**: {len(fake) + len(true):,}")
         st.write(f"**Fake Articles**: {len(fake):,}")

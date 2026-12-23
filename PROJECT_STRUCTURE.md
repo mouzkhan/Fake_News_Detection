@@ -15,8 +15,8 @@ Fake_News_Detection/
 ├── 📄 RESEARCH_SUMMARY.md          # Harvard application summary
 ├── 📄 PROJECT_STRUCTURE.md         # This file
 │
-├── 📄 Fake.csv                     # Original fake news dataset (45,944 samples)
-├── 📄 True.csv                     # Original true news dataset (42,587 samples)
+├── 📄 Fake_github.csv.gz           # Compressed fake news dataset (45,944 samples)
+├── 📄 True_github.csv.gz           # Compressed true news dataset (42,587 samples)
 │
 ├── 📄 train_model.py               # Original basic training script
 ├── 📄 train_model_fast.py          # Fast training with 10k samples
@@ -41,8 +41,8 @@ Fake_News_Detection/
 ### Dataset Files
 | File | Size | Description |
 |------|------|-------------|
-| Fake.csv | ~20MB | 45,944 fake news articles |
-| True.csv | ~18MB | 42,587 true news articles |
+| Fake_github.csv.gz | ~30MB | 45,944 fake news articles |
+| True_github.csv.gz | ~19MB | 42,587 true news articles |
 
 ### Training Scripts
 | File | Samples | Features | Time | Use Case |

@@ -23,8 +23,8 @@ This project presents a machine learning-based approach to fake news detection u
 
 ```
 Fake_News_Detection/
-├── Fake.csv                    # Fake news dataset
-├── True.csv                    # Real news dataset
+├── Fake_github.csv.gz          # Compressed fake news dataset
+├── True_github.csv.gz          # Compressed real news dataset
 ├── train_model_enhanced.py     # Enhanced training script with evaluation
 ├── app_enhanced.py             # Enhanced Streamlit web application
 ├── fake_news_model.pkl         # Saved trained model
@@ -87,8 +87,8 @@ We compare the following classification algorithms:
 ### Source
 
 The dataset combines two publicly available datasets:
-- **Fake.csv**: Contains 23,481 fake news articles
-- **True.csv**: Contains 21,417 true news articles
+- **Fake_github.csv.gz**: Contains the compressed fake news dataset
+- **True_github.csv.gz**: Contains the compressed true news dataset
 
 ### Dataset Statistics
 

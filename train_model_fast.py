@@ -25,8 +25,8 @@ print("=" * 80)
 # ============================================================================
 print("\n[1/5] Loading dataset...")
 
-fake = pd.read_csv("Fake.csv")
-true = pd.read_csv("True.csv")
+fake = pd.read_csv("Fake_github.csv.gz")
+true = pd.read_csv("True_github.csv.gz")
 
 # Add labels
 fake['label'] = 0

@@ -30,7 +30,8 @@
 ┌─────────────────────────────────────────────────────────────┐
 │                        DATA LAYER                           │
 │  ┌──────────────┐        ┌──────────────┐                   │
-│  │  Fake.csv    │        │  True.csv    │                   │
+│  │ Fake_github  │        │ True_github  │                   │
+│  │   .csv.gz    │        │   .csv.gz    │                   │
 │  │  45,944 rows │        │  42,587 rows │                   │
 │  └──────┬───────┘        └──────┬───────┘                   │
 │         │                        │                           │
@@ -77,8 +78,8 @@
 
 | File | Size | Purpose | Status |
 |------|------|---------|--------|
-| `Fake.csv` | ~20MB | Fake news dataset | Input |
-| `True.csv` | ~18MB | Real news dataset | Input |
+| `Fake_github.csv.gz` | ~30MB | Compressed fake news dataset | Input |
+| `True_github.csv.gz` | ~19MB | Compressed real news dataset | Input |
 | `train_model.py` | ~4KB | Basic training script | Usage |
 | `train_model_fast.py` | ~5KB | Quick training (10k samples) | Usage |
 | `train_model_enhanced.py` | ~12KB | Comprehensive training with visualizations | Research |
@@ -111,8 +112,8 @@
 ### 1. Data Loading & Exploration
 
 **Dataset Sources:**
-- **Fake.csv**: 45,944 fake news articles from various sources
-- **True.csv**: 42,587 real news articles from verified sources
+- **Fake_github.csv.gz**: 45,944 fake news articles from various sources
+- **True_github.csv.gz**: 42,587 real news articles from verified sources
 - Combined total: 88,531 articles
 
 **Dataset Features:**

@@ -44,8 +44,8 @@ with st.sidebar:
     st.subheader("📊 Dataset Statistics")
     
     try:
-        fake = pd.read_csv("Fake.csv")
-        true = pd.read_csv("True.csv")
+        fake = pd.read_csv("Fake_github.csv.gz")
+        true = pd.read_csv("True_github.csv.gz")
         total = len(fake) + len(true)
         
         st.write(f"**Total Articles**: {total:,}")
