@@ -2,14 +2,14 @@
 
 ## 📋 Quick Start
 
-1. **Make sure model is trained:**
+1. **Make sure the model is trained:**
 ```bash
-python train_model.py
+python train_model_fast.py
 ```
 
-2. **Run the web app:**
+2. **Run the professional web app:**
 ```bash
-streamlit run app.py
+streamlit run app_professional.py
 ```
 
 3. **Open your browser:** http://localhost:8501
@@ -180,8 +180,8 @@ print("REAL" if prediction == 1 else "FAKE")
 
 ## 📞 Troubleshooting
 
-**Problem**: Short inputs give weird results
-**Solution**: Use longer news articles (2-3 sentences minimum)
+**Problem**: Short inputs give inconsistent results
+**Solution**: Longer articles give the model more text to analyze, but no input length guarantees a correct classification.
 
 **Problem**: Model says everything is FAKE
 **Solution**: Retrain with more diverse data
